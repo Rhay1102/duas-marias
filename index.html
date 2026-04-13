@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Duas Marias 💖</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>💖 Duas Marias - Caixa 💖</header>
+
+<div class="container">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#D3AF37">
+
+  <input id="usuario" placeholder="Funcionário">
+  <input id="descricao" placeholder="Descrição">
+  <input id="valor" type="number" placeholder="Valor">
+  <input id="data" type="date">
+
+  <input id="comprovante" type="file" accept="image/*">
+
+  <select id="tipo">
+    <option value="entrada">Entrada</option>
+    <option value="saida">Saída</option>
+  </select>
+
+  <button onclick="adicionar()">Adicionar</button>
+
+  <h3>💰 Total do Dia: R$ <span id="totalDia">0</span></h3>
+
+  <canvas id="grafico"></canvas>
+
+  <ul id="lista"></ul>
+
+  <h3>📸 Comprovantes</h3>
+  <div id="galeria"></div>
+
+</div>
+
+<div id="modal" class="modal" onclick="fecharModal()">
+  <img id="imgModal">
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
